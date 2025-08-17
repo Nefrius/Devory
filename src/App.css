@@ -36,3 +36,9 @@
     transform: rotate(360deg);
   }
 }
+
+::selection {
+  background: #494949;
+  color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
